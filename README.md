@@ -18,13 +18,13 @@ things down so the next person doesn't have to start again.
 - **Automation**: PowerShell, Python, GitHub Actions
 - **AI**: building internal tools with Claude Code; a team of AI agents that fixes logged bugs overnight under
   human approval; designing a permission-aware study assistant over SharePoint
-- **Operations**: self-hosted remote support (RDP, SSH, MeshCentral) in one desktop tool, UPS and power
+- **Operations**: one desktop tool for remote support to servers and PCs, UPS and power
   monitoring, patch compliance checks that don't just trust the RMM's "fully patched"
 
 ### Results
 
 - **Cutting over £11,000 a year**: just under £8,000 already saved by replacing paid tools with
-  nine in-house web apps, and about £3,700 more once the move from Jamf to Intune finishes (pupil
+  in-house web apps (ten now in production), and about £3,700 more once the move from Jamf to Intune finishes (pupil
   iPads and new Macs done)
 - **Apps that look after themselves**: more than 1,000 changes merged through one security
   pipeline; AI agents fix routine bugs overnight, I approve each change, and approved changes
