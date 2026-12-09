@@ -16,12 +16,22 @@ things down so the next person doesn't have to start again.
 - **Azure**: tenant baseline, Azure Policy, budget alerts, Azure Arc for on-premises servers, GitHub OIDC
 - **Infrastructure**: Windows Server, Hyper-V and Hyper-V Replica, switching, Wi-Fi, firewalls, WAN failover
 - **Automation**: PowerShell, Python, GitHub Actions
-- **AI**: building internal tools with Claude Code; designing a permission-aware study assistant over SharePoint
+- **AI**: building internal tools with Claude Code; a team of AI agents that fixes logged bugs overnight under
+  human approval; designing a permission-aware study assistant over SharePoint
+- **Operations**: self-hosted remote support (RDP, SSH, MeshCentral) in one desktop tool, UPS and power
+  monitoring, patch compliance checks that don't just trust the RMM's "fully patched"
 
 ### Results
 
 - **Saved over £11,000 a year**: about £3,700 by moving 450 iPads and 20 Macs from Jamf to
   Intune, and just under £8,000 by replacing paid tools with nine in-house web apps
+- **Apps that look after themselves**: more than 1,000 changes merged through one security
+  pipeline; AI agents fix routine bugs overnight, I approve each change, and approved changes
+  deploy themselves through staging with automatic rollback
+- **Replaced emailed spreadsheets of pupil data** with a secure attendance app, built and live in
+  about a week, with a full audit log and its data protection impact assessment drafted alongside the build
+- **Built a hands-on technical assessment** for hiring engineers: an isolated virtual lab that
+  candidates reach in a browser, marked automatically by script
 - **Raised the IT standard**: rewrote about 20 IT policies into 10; the school is on track for
   Cyber Essentials in 2027
 - **Replaced an unreliable phone system** with hosted 3CX (about 65 handsets)
@@ -38,14 +48,15 @@ things down so the next person doesn't have to start again.
 | [network-diagram-as-code](https://github.com/williams1787/network-diagram-as-code) | A network diagram generated from a YAML file, so it stays up to date |
 | [secure-app-pipeline](https://github.com/williams1787/secure-app-pipeline) | A CI/CD pipeline with security gates: secret and vulnerability scanning, staging, controlled release |
 | [entra-sso-react-starter](https://github.com/williams1787/entra-sso-react-starter) | A starter web app with Entra ID single sign-on, containerised and running through that pipeline |
-| [case-studies](https://github.com/williams1787/case-studies) | Short write-ups: Jamf to Intune, a Hyper-V Replica outage, a phone system rollout, secure app delivery |
+| [case-studies](https://github.com/williams1787/case-studies) | Short write-ups: Jamf to Intune, a Hyper-V Replica outage, a phone system rollout, secure app delivery, self-maintaining apps, a technical assessment lab |
 
 ### How I build software
 
 I'm an infrastructure engineer, not a software developer. I build the web apps with
 [Claude Code](https://claude.com/claude-code) as an AI pair programmer. I set the requirements,
 the architecture and the security rules, review every change, and run the hosting, CI/CD and
-monitoring myself. The pipeline repo shows the guardrails that make that safe.
+monitoring myself. The pipeline repo shows the guardrails that make that safe. AI agents now do
+much of the routine maintenance too, but nothing reaches production without my approval.
 
 ### Currently
 
