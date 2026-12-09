@@ -62,6 +62,5 @@ much of the routine maintenance too, but nothing reaches production without my a
 ### Currently
 
 - Studying for **MD-102** (Endpoint Administrator), then **AZ-104** (Azure Administrator)
-- Interested in Microsoft infrastructure consultancy: Azure, Microsoft 365, Intune and Entra ID
 
 📫 [LinkedIn](https://www.linkedin.com/in/dan-williams-24baba224)
