@@ -43,6 +43,7 @@ things down so the next person doesn't have to start again.
 
 | Repo | What it shows |
 | --- | --- |
+| [m365-tenant-assessment](https://github.com/williams1787/m365-tenant-assessment) | Read-only security assessment of a Microsoft 365 tenant in minutes: 18 checks across MFA, admin roles, guests, apps, sharing and devices, with a report of what to fix |
 | [entra-ca-baseline](https://github.com/williams1787/entra-ca-baseline) | Conditional Access policies as code: MFA for everyone, legacy auth blocked, phishing-resistant MFA for admins, with drift checks and a safe report-only deploy |
 | [ad-dependency-audit](https://github.com/williams1787/ad-dependency-audit) | Finding everything that still depends on Active Directory before a move to Entra ID |
 | [intune-scripts](https://github.com/williams1787/intune-scripts) | Intune detection and remediation scripts for common classroom and office fixes |
