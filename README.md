@@ -23,8 +23,9 @@ things down so the next person doesn't have to start again.
 
 ### Results
 
-- **Saved over £11,000 a year**: about £3,700 by moving 450 iPads and 20 Macs from Jamf to
-  Intune, and just under £8,000 by replacing paid tools with nine in-house web apps
+- **Cutting over £11,000 a year**: just under £8,000 already saved by replacing paid tools with
+  nine in-house web apps, and about £3,700 more once the move from Jamf to Intune finishes (pupil
+  iPads and new Macs done)
 - **Apps that look after themselves**: more than 1,000 changes merged through one security
   pipeline; AI agents fix routine bugs overnight, I approve each change, and approved changes
   deploy themselves through staging with automatic rollback
