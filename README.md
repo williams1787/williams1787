@@ -45,6 +45,7 @@ things down so the next person doesn't have to start again.
 | --- | --- |
 | [m365-tenant-assessment](https://github.com/williams1787/m365-tenant-assessment) | Read-only security assessment of a Microsoft 365 tenant in minutes: 18 checks across MFA, admin roles, guests, apps, sharing and devices, with a report of what to fix |
 | [entra-ca-baseline](https://github.com/williams1787/entra-ca-baseline) | Conditional Access policies as code: MFA for everyone, legacy auth blocked, phishing-resistant MFA for admins, with drift checks and a safe report-only deploy |
+| [intune-baseline](https://github.com/williams1787/intune-baseline) | Intune compliance policies and Windows update rings as code, with drift checks, a safe unassigned deploy and tests that hold update rings to the 14-day patching rule |
 | [azure-landing-zone-bicep](https://github.com/williams1787/azure-landing-zone-bicep) | Azure landing zone in Bicep: policy guardrails, central logging, a budget, a locked-down hub network and Key Vault, tested in CI and deployed with OIDC |
 | [ad-dependency-audit](https://github.com/williams1787/ad-dependency-audit) | Finding everything that still depends on Active Directory before a move to Entra ID |
 | [intune-scripts](https://github.com/williams1787/intune-scripts) | Intune detection and remediation scripts for common classroom and office fixes |
